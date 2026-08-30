@@ -1,0 +1,4077 @@
+{
+  "scored_at_gt": "dataset/holdout_labels",
+  "n_docs": 40,
+  "settings": {
+    "fold_digits": false,
+    "strict_keys": false,
+    "bootstrap": 10000
+  },
+  "runs": [
+    {
+      "run": "base_4bit",
+      "dir": "tmp/eval/base_4bit",
+      "meta": {
+        "model_path": "unsloth/Qwen3.5-4B",
+        "is_base_model": true,
+        "load_in_4bit": true,
+        "image_resize": 2048,
+        "max_seq_length": 8096,
+        "max_new_tokens": 2048,
+        "decoding": "greedy (do_sample=False)",
+        "images_dir": "dataset/holdout_images",
+        "config": "configs/config.yaml",
+        "prompt_file": "prompts/extraction_prompt.txt",
+        "prompt_sha256": "6432ff1f616c87d4260c730a8f229ffe8e9d322b1807beaed25919772e158859",
+        "git_sha": "7d10438-dirty",
+        "n_images": 40
+      },
+      "overall": {
+        "precision": 0.31866383881230115,
+        "recall": 0.3190021231422505,
+        "f1": 0.3188328912466843
+      },
+      "sections": {
+        "metadata": {
+          "precision": 0.5830721003134797,
+          "recall": 0.5961538461538461,
+          "f1": 0.589540412044374,
+          "tp": 186,
+          "fp": 133,
+          "fn": 126
+        },
+        "headers": {
+          "precision": 0.2465753424657534,
+          "recall": 0.1909814323607427,
+          "f1": 0.21524663677130043,
+          "tp": 144,
+          "fp": 440,
+          "fn": 610
+        },
+        "owners": {
+          "precision": 0.35845213849287166,
+          "recall": 0.5146198830409356,
+          "f1": 0.42256902761104437,
+          "tp": 176,
+          "fp": 315,
+          "fn": 166
+        },
+        "dags": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 184,
+          "fn": 300
+        },
+        "remarks": {
+          "precision": 0.056,
+          "recall": 0.2916666666666667,
+          "f1": 0.09395973154362416,
+          "tp": 7,
+          "fp": 118,
+          "fn": 17
+        },
+        "summary": {
+          "precision": 0.09523809523809523,
+          "recall": 0.1388888888888889,
+          "f1": 0.11299435028248588,
+          "tp": 10,
+          "fp": 95,
+          "fn": 62
+        },
+        "scalar": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1": 0.9873417721518987,
+          "tp": 78,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "fields": {
+        "headers.label": {
+          "tp": 114,
+          "fp": 310,
+          "fn": 378,
+          "section": "headers",
+          "support": 492,
+          "precision": 0.2688679245283019,
+          "recall": 0.23170731707317074,
+          "f1": 0.24890829694323144
+        },
+        "dags[A].৭": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 47,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "summary.total_land_acre": {
+          "tp": 0,
+          "fp": 38,
+          "fn": 22,
+          "section": "summary",
+          "support": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "summary.dag_count_note": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "section": "summary",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "owners.top_row": {
+          "tp": 36,
+          "fp": 30,
+          "fn": 4,
+          "section": "owners",
+          "support": 40,
+          "precision": 0.5454545454545454,
+          "recall": 0.9,
+          "f1": 0.679245283018868
+        },
+        "owners.address": {
+          "tp": 1,
+          "fp": 45,
+          "fn": 44,
+          "section": "owners",
+          "support": 45,
+          "precision": 0.021739130434782608,
+          "recall": 0.022222222222222223,
+          "f1": 0.021978021978021976
+        },
+        "metadata.জেএলনং": {
+          "tp": 35,
+          "fp": 1,
+          "fn": 5,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.9722222222222222,
+          "recall": 0.875,
+          "f1": 0.9210526315789473
+        },
+        "headers.sub_label": {
+          "tp": 30,
+          "fp": 130,
+          "fn": 232,
+          "section": "headers",
+          "support": 262,
+          "precision": 0.1875,
+          "recall": 0.11450381679389313,
+          "f1": 0.14218009478672988
+        },
+        "owners.share": {
+          "tp": 76,
+          "fp": 9,
+          "fn": 12,
+          "section": "owners",
+          "support": 88,
+          "precision": 0.8941176470588236,
+          "recall": 0.8636363636363636,
+          "f1": 0.8786127167630058
+        },
+        "owners.father_name": {
+          "tp": 8,
+          "fp": 48,
+          "fn": 25,
+          "section": "owners",
+          "support": 33,
+          "precision": 0.14285714285714285,
+          "recall": 0.24242424242424243,
+          "f1": 0.1797752808988764
+        },
+        "owners.spouse_name": {
+          "tp": 1,
+          "fp": 30,
+          "fn": 18,
+          "section": "owners",
+          "support": 19,
+          "precision": 0.03225806451612903,
+          "recall": 0.05263157894736842,
+          "f1": 0.039999999999999994
+        },
+        "owners.name": {
+          "tp": 34,
+          "fp": 51,
+          "fn": 55,
+          "section": "owners",
+          "support": 89,
+          "precision": 0.4,
+          "recall": 0.38202247191011235,
+          "f1": 0.39080459770114945
+        },
+        "metadata.বিভাগ": {
+          "tp": 29,
+          "fp": 5,
+          "fn": 11,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.8529411764705882,
+          "recall": 0.725,
+          "f1": 0.7837837837837837
+        },
+        "metadata.খতিয়াননং": {
+          "tp": 37,
+          "fp": 1,
+          "fn": 2,
+          "section": "metadata",
+          "support": 39,
+          "precision": 0.9736842105263158,
+          "recall": 0.9487179487179487,
+          "f1": 0.9610389610389611
+        },
+        "remarks.১": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "owners.serial": {
+          "tp": 20,
+          "fp": 63,
+          "fn": 8,
+          "section": "owners",
+          "support": 28,
+          "precision": 0.24096385542168675,
+          "recall": 0.7142857142857143,
+          "f1": 0.36036036036036034
+        },
+        "dags[A].৪": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 47,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "summary.total_land_percentage": {
+          "tp": 9,
+          "fp": 16,
+          "fn": 30,
+          "section": "summary",
+          "support": 39,
+          "precision": 0.36,
+          "recall": 0.23076923076923078,
+          "f1": 0.28125
+        },
+        "owners.mother_name": {
+          "tp": 0,
+          "fp": 39,
+          "fn": 0,
+          "section": "owners",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.starts_at_dag_number": {
+          "tp": 4,
+          "fp": 58,
+          "fn": 8,
+          "section": "remarks",
+          "support": 12,
+          "precision": 0.06451612903225806,
+          "recall": 0.3333333333333333,
+          "f1": 0.1081081081081081
+        },
+        "metadata.মৌজা": {
+          "tp": 9,
+          "fp": 19,
+          "fn": 31,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.32142857142857145,
+          "recall": 0.225,
+          "f1": 0.2647058823529412
+        },
+        "summary.other": {
+          "tp": 1,
+          "fp": 10,
+          "fn": 10,
+          "section": "summary",
+          "support": 11,
+          "precision": 0.09090909090909091,
+          "recall": 0.09090909090909091,
+          "f1": 0.09090909090909091
+        },
+        "dags[A].৮(খ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 47,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.খানা": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scalar.page": {
+          "tp": 39,
+          "fp": 0,
+          "fn": 1,
+          "section": "scalar",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1": 0.9873417721518987
+        },
+        "metadata.রেসানং": {
+          "tp": 2,
+          "fp": 4,
+          "fn": 19,
+          "section": "metadata",
+          "support": 21,
+          "precision": 0.3333333333333333,
+          "recall": 0.09523809523809523,
+          "f1": 0.14814814814814814
+        },
+        "metadata.জেলা": {
+          "tp": 32,
+          "fp": 6,
+          "fn": 8,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.8421052631578947,
+          "recall": 0.8,
+          "f1": 0.8205128205128205
+        },
+        "metadata.মোজা": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[A].৫(ক)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 32,
+          "section": "dags",
+          "support": 32,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.জেসাংনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.থানা": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 32,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.7272727272727273,
+          "recall": 0.2,
+          "f1": 0.3137254901960785
+        },
+        "scalar.table": {
+          "tp": 39,
+          "fp": 0,
+          "fn": 1,
+          "section": "scalar",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1": 0.9873417721518987
+        },
+        "metadata.পৃষ্ঠানং": {
+          "tp": 17,
+          "fp": 5,
+          "fn": 6,
+          "section": "metadata",
+          "support": 23,
+          "precision": 0.7727272727272727,
+          "recall": 0.7391304347826086,
+          "f1": 0.7555555555555555
+        },
+        "dags[A].code": {
+          "tp": 0,
+          "fp": 73,
+          "fn": 0,
+          "section": "dags",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৬": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].code": {
+          "tp": 0,
+          "fp": 76,
+          "fn": 0,
+          "section": "dags",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৩(ক)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৫(খ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "section": "dags",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৭(খ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৮": {
+          "tp": 1,
+          "fp": 10,
+          "fn": 2,
+          "section": "remarks",
+          "support": 3,
+          "precision": 0.09090909090909091,
+          "recall": 0.3333333333333333,
+          "f1": 0.14285714285714288
+        },
+        "metadata.শীটনং": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 3,
+          "section": "metadata",
+          "support": 12,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "dags[B].৩(খ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.উপজেলাখানা": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৪(গ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৪(খ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.জরিপেরনাম": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 3,
+          "section": "metadata",
+          "support": 11,
+          "precision": 0.7272727272727273,
+          "recall": 0.7272727272727273,
+          "f1": 0.7272727272727273
+        },
+        "dags[B].<code>": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "section": "dags",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৭(ক)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "dags",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৬": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "summary.total_shotangsho_words": {
+          "tp": 0,
+          "fp": 22,
+          "fn": 0,
+          "section": "summary",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৭(খ)": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.ফরমনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.কম্পিউটারকোড": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[A].৬(খ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 26,
+          "section": "dags",
+          "support": 26,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৯": {
+          "tp": 2,
+          "fp": 11,
+          "fn": 7,
+          "section": "remarks",
+          "support": 9,
+          "precision": 0.15384615384615385,
+          "recall": 0.2222222222222222,
+          "f1": 0.18181818181818185
+        },
+        "metadata.তারিখ": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেডসাত্তনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.মুদ্রা": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.label": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.code": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.মুদ্রণ": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজিস্যিনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.কম্পিউটারেরকোড": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[A].৫(খ)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "section": "dags",
+          "support": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজিসার্ভেনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজসাতনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজিস্ট্রনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.১১": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.১০": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.জিএলনং": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজসাইননং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.১৩": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেডসার্ভিনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.মোটজমি": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.১৮১২": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রয়েসাইটনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.বিতাগ": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[A].sub_label": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "section": "dags",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৭": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেডসাইননং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেওসাইনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেডসাইন": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজসার্ভেনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজসার্চনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.পুঞ্জনং": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেওসাইননং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[A].value": {
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "section": "dags",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.চাকাসিটিজরিপ": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেংসংনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেজসাত্তনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.দেএলনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৪(খ)": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৩(ক)": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৪(ক)": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৫(খ)": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৫(ক)": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.উপজেলাখান": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[A].৮(ক)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "section": "dags",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[B].৫(ক)": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "dags",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.উপজেলাআঞ্চল": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.দক্ষবিষয়কবাঅন্যান্যবিশেষমন্তব্য": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.উপজেলাখানার": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.বাংলাদেশফরমনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৩(খ)": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেংসাংনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "section": "metadata",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেফারেন্সনং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "dags[A].label": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "section": "dags",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.text": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেটসাইননং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.১২": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "remarks",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেসাইট": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেসা২২নং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.ঢাকাসিটিজরিপ": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.পুঁশানং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.পূর্ণনাম": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "rows": {
+        "owners": {
+          "exact": 35,
+          "over": 1,
+          "under": 4,
+          "gt": 89,
+          "pred": 85
+        },
+        "dags": {
+          "exact": 23,
+          "over": 16,
+          "under": 1,
+          "gt": 59,
+          "pred": 158
+        }
+      },
+      "exact_doc_match": 0,
+      "n_docs": 40,
+      "structural": {
+        "ok": 39,
+        "unparseable": 1,
+        "missing": 0,
+        "incomplete_keys": 0
+      },
+      "per_doc": {
+        "khatian_0004": {
+          "f1": 0.2549019607843137,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0013": {
+          "f1": 0.3816793893129771,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 68,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0014": {
+          "f1": 0.35,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 57,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0016": {
+          "f1": 0.46428571428571425,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 55,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0017": {
+          "f1": 0.40310077519379844,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 56,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0045": {
+          "f1": 0.27848101265822783,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0048": {
+          "f1": 0.23404255319148937,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0053": {
+          "f1": 0.23404255319148937,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0058": {
+          "f1": 0.2891566265060241,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0075": {
+          "f1": 0.3209876543209877,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0085": {
+          "f1": 0.3407407407407407,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 63,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0105": {
+          "f1": 0.37777777777777777,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 45,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0115": {
+          "f1": 0.2526315789473684,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0116": {
+          "f1": 0.2047244094488189,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 60,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "2-4",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0118": {
+          "f1": 0.2549019607843137,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0123": {
+          "f1": 0.368421052631579,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0129": {
+          "f1": 0.23300970873786409,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0144": {
+          "f1": 0.3466666666666667,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0146": {
+          "f1": 0.4473684210526315,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0228": {
+          "f1": 0.275,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0230": {
+          "f1": 0.0,
+          "exact": false,
+          "status": "unparseable",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0243": {
+          "f1": 0.3714285714285715,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 38,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0272": {
+          "f1": 0.32941176470588235,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0294": {
+          "f1": 0.22448979591836735,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0302": {
+          "f1": 0.27906976744186046,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0322": {
+          "f1": 0.2692307692307692,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0323": {
+          "f1": 0.29702970297029707,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 51,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0329": {
+          "f1": 0.40944881889763785,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 65,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "5+",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0348": {
+          "f1": 0.3953488372093023,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0353": {
+          "f1": 0.4000000000000001,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0367": {
+          "f1": 0.31372549019607837,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 45,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0378": {
+          "f1": 0.30952380952380953,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0380": {
+          "f1": 0.30000000000000004,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 51,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0387": {
+          "f1": 0.38938053097345127,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0399": {
+          "f1": 0.33333333333333337,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0401": {
+          "f1": 0.32967032967032966,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0410": {
+          "f1": 0.32432432432432434,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 65,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "5+",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0435": {
+          "f1": 0.3733333333333333,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0437": {
+          "f1": 0.35000000000000003,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0469": {
+          "f1": 0.28571428571428575,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        }
+      }
+    },
+    {
+      "run": "87img_4bit",
+      "dir": "tmp/eval/87img_4bit",
+      "meta": {
+        "model_path": "outputs/adapters/run1",
+        "is_base_model": false,
+        "load_in_4bit": true,
+        "image_resize": 2048,
+        "max_seq_length": 8096,
+        "max_new_tokens": 2048,
+        "decoding": "greedy (do_sample=False)",
+        "images_dir": "dataset/holdout_images",
+        "config": "configs/config.yaml",
+        "prompt_file": "prompts/extraction_prompt.txt",
+        "prompt_sha256": "6432ff1f616c87d4260c730a8f229ffe8e9d322b1807beaed25919772e158859",
+        "git_sha": "7d10438-dirty",
+        "n_images": 40
+      },
+      "overall": {
+        "precision": 0.888055704338511,
+        "recall": 0.8800424628450106,
+        "f1": 0.8840309250866436
+      },
+      "sections": {
+        "metadata": {
+          "precision": 0.9208860759493671,
+          "recall": 0.9326923076923077,
+          "f1": 0.9267515923566879,
+          "tp": 291,
+          "fp": 25,
+          "fn": 21
+        },
+        "headers": {
+          "precision": 0.9339622641509434,
+          "recall": 0.9190981432360743,
+          "f1": 0.9264705882352943,
+          "tp": 693,
+          "fp": 49,
+          "fn": 61
+        },
+        "owners": {
+          "precision": 0.771513353115727,
+          "recall": 0.7602339181286549,
+          "f1": 0.7658321060382917,
+          "tp": 260,
+          "fp": 77,
+          "fn": 82
+        },
+        "dags": {
+          "precision": 0.85,
+          "recall": 0.85,
+          "f1": 0.85,
+          "tp": 255,
+          "fp": 45,
+          "fn": 45
+        },
+        "remarks": {
+          "precision": 0.7272727272727273,
+          "recall": 0.6666666666666666,
+          "f1": 0.6956521739130435,
+          "tp": 16,
+          "fp": 6,
+          "fn": 8
+        },
+        "summary": {
+          "precision": 0.9,
+          "recall": 0.875,
+          "f1": 0.8873239436619719,
+          "tp": 63,
+          "fp": 7,
+          "fn": 9
+        },
+        "scalar": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 80,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": {
+        "headers.label": {
+          "tp": 452,
+          "fp": 39,
+          "fn": 40,
+          "section": "headers",
+          "support": 492,
+          "precision": 0.9205702647657841,
+          "recall": 0.9186991869918699,
+          "f1": 0.9196337741607324
+        },
+        "dags[A].৭": {
+          "tp": 44,
+          "fp": 3,
+          "fn": 3,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.9361702127659575,
+          "recall": 0.9361702127659575,
+          "f1": 0.9361702127659575
+        },
+        "summary.total_land_acre": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 2,
+          "section": "summary",
+          "support": 22,
+          "precision": 0.9523809523809523,
+          "recall": 0.9090909090909091,
+          "f1": 0.9302325581395349
+        },
+        "owners.top_row": {
+          "tp": 37,
+          "fp": 0,
+          "fn": 3,
+          "section": "owners",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 0.925,
+          "f1": 0.961038961038961
+        },
+        "owners.address": {
+          "tp": 16,
+          "fp": 27,
+          "fn": 29,
+          "section": "owners",
+          "support": 45,
+          "precision": 0.37209302325581395,
+          "recall": 0.35555555555555557,
+          "f1": 0.36363636363636365
+        },
+        "metadata.জেএলনং": {
+          "tp": 38,
+          "fp": 2,
+          "fn": 2,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1": 0.9500000000000001
+        },
+        "headers.sub_label": {
+          "tp": 241,
+          "fp": 10,
+          "fn": 21,
+          "section": "headers",
+          "support": 262,
+          "precision": 0.9601593625498008,
+          "recall": 0.9198473282442748,
+          "f1": 0.939571150097466
+        },
+        "owners.share": {
+          "tp": 88,
+          "fp": 1,
+          "fn": 0,
+          "section": "owners",
+          "support": 88,
+          "precision": 0.9887640449438202,
+          "recall": 1.0,
+          "f1": 0.9943502824858756
+        },
+        "owners.name": {
+          "tp": 64,
+          "fp": 25,
+          "fn": 25,
+          "section": "owners",
+          "support": 89,
+          "precision": 0.7191011235955056,
+          "recall": 0.7191011235955056,
+          "f1": 0.7191011235955056
+        },
+        "metadata.বিভাগ": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.খতিয়াননং": {
+          "tp": 39,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 39,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "owners.father_name": {
+          "tp": 19,
+          "fp": 14,
+          "fn": 14,
+          "section": "owners",
+          "support": 33,
+          "precision": 0.5757575757575758,
+          "recall": 0.5757575757575758,
+          "f1": 0.5757575757575758
+        },
+        "dags[A].৪": {
+          "tp": 38,
+          "fp": 9,
+          "fn": 9,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.8085106382978723,
+          "recall": 0.8085106382978723,
+          "f1": 0.8085106382978723
+        },
+        "summary.total_land_percentage": {
+          "tp": 38,
+          "fp": 1,
+          "fn": 1,
+          "section": "summary",
+          "support": 39,
+          "precision": 0.9743589743589743,
+          "recall": 0.9743589743589743,
+          "f1": 0.9743589743589743
+        },
+        "metadata.মৌজা": {
+          "tp": 34,
+          "fp": 6,
+          "fn": 6,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.85,
+          "recall": 0.85,
+          "f1": 0.85
+        },
+        "summary.other": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 6,
+          "section": "summary",
+          "support": 11,
+          "precision": 0.5,
+          "recall": 0.45454545454545453,
+          "f1": 0.47619047619047616
+        },
+        "dags[A].৮(খ)": {
+          "tp": 41,
+          "fp": 6,
+          "fn": 6,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.8723404255319149,
+          "recall": 0.8723404255319149,
+          "f1": 0.8723404255319149
+        },
+        "scalar.page": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "scalar",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.রেসানং": {
+          "tp": 18,
+          "fp": 7,
+          "fn": 3,
+          "section": "metadata",
+          "support": 21,
+          "precision": 0.72,
+          "recall": 0.8571428571428571,
+          "f1": 0.782608695652174
+        },
+        "metadata.জেলা": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[A].৫(ক)": {
+          "tp": 24,
+          "fp": 3,
+          "fn": 8,
+          "section": "dags",
+          "support": 32,
+          "precision": 0.8888888888888888,
+          "recall": 0.75,
+          "f1": 0.8135593220338982
+        },
+        "metadata.থানা": {
+          "tp": 39,
+          "fp": 1,
+          "fn": 1,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.975,
+          "recall": 0.975,
+          "f1": 0.975
+        },
+        "scalar.table": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "scalar",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.পৃষ্ঠানং": {
+          "tp": 20,
+          "fp": 6,
+          "fn": 3,
+          "section": "metadata",
+          "support": 23,
+          "precision": 0.7692307692307693,
+          "recall": 0.8695652173913043,
+          "f1": 0.8163265306122449
+        },
+        "dags[B].৬": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "owners.spouse_name": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 3,
+          "section": "owners",
+          "support": 19,
+          "precision": 0.8888888888888888,
+          "recall": 0.8421052631578947,
+          "f1": 0.8648648648648649
+        },
+        "owners.serial": {
+          "tp": 20,
+          "fp": 8,
+          "fn": 8,
+          "section": "owners",
+          "support": 28,
+          "precision": 0.7142857142857143,
+          "recall": 0.7142857142857143,
+          "f1": 0.7142857142857143
+        },
+        "dags[B].৩(ক)": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334
+        },
+        "dags[B].৫(খ)": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৭(খ)": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.শীটনং": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৩(খ)": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334
+        },
+        "dags[B].৪(গ)": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৪(খ)": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 4,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "metadata.জরিপেরনাম": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 11,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৭(ক)": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[A].৬(খ)": {
+          "tp": 23,
+          "fp": 3,
+          "fn": 3,
+          "section": "dags",
+          "support": 26,
+          "precision": 0.8846153846153846,
+          "recall": 0.8846153846153846,
+          "f1": 0.8846153846153846
+        },
+        "dags[A].৫(খ)": {
+          "tp": 7,
+          "fp": 11,
+          "fn": 8,
+          "section": "dags",
+          "support": 15,
+          "precision": 0.3888888888888889,
+          "recall": 0.4666666666666667,
+          "f1": 0.42424242424242425
+        },
+        "remarks.৯": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 4,
+          "section": "remarks",
+          "support": 9,
+          "precision": 0.625,
+          "recall": 0.5555555555555556,
+          "f1": 0.5882352941176471
+        },
+        "remarks.starts_at_dag_number": {
+          "tp": 9,
+          "fp": 2,
+          "fn": 3,
+          "section": "remarks",
+          "support": 12,
+          "precision": 0.8181818181818182,
+          "recall": 0.75,
+          "f1": 0.7826086956521738
+        },
+        "dags[A].৩": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "dags",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.জেসানং": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.দাখাসিটিজরিপ": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেংসংনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৮": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "section": "remarks",
+          "support": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "dags[A].৮(ক)": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৫(ক)": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.বাংলাদেশফরমনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেংসাংনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "section": "metadata",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেসা২২নং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.দাকাসিটিজরিপ": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "rows": {
+        "owners": {
+          "exact": 40,
+          "over": 0,
+          "under": 0,
+          "gt": 89,
+          "pred": 89
+        },
+        "dags": {
+          "exact": 40,
+          "over": 0,
+          "under": 0,
+          "gt": 59,
+          "pred": 59
+        }
+      },
+      "exact_doc_match": 1,
+      "n_docs": 40,
+      "structural": {
+        "ok": 40,
+        "unparseable": 0,
+        "missing": 0,
+        "incomplete_keys": 0
+      },
+      "per_doc": {
+        "khatian_0004": {
+          "f1": 0.9655172413793104,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0013": {
+          "f1": 0.8382352941176471,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 68,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0014": {
+          "f1": 0.8771929824561403,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 57,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0016": {
+          "f1": 0.9090909090909091,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 55,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0017": {
+          "f1": 0.9464285714285714,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 56,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0045": {
+          "f1": 0.975,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0048": {
+          "f1": 0.9795918367346939,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0053": {
+          "f1": 0.9361702127659575,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0058": {
+          "f1": 1.0,
+          "exact": true,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0075": {
+          "f1": 0.9629629629629629,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0085": {
+          "f1": 0.9682539682539683,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 63,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0105": {
+          "f1": 0.9777777777777777,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 45,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0115": {
+          "f1": 0.8636363636363636,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0116": {
+          "f1": 0.8983050847457628,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 60,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "2-4",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0118": {
+          "f1": 0.9347826086956522,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0123": {
+          "f1": 0.8860759493670887,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0129": {
+          "f1": 0.8723404255319149,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0144": {
+          "f1": 0.9743589743589743,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0146": {
+          "f1": 0.9195402298850575,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0228": {
+          "f1": 0.8974358974358975,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0230": {
+          "f1": 0.6326530612244898,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0243": {
+          "f1": 0.88,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 38,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0272": {
+          "f1": 0.924731182795699,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0294": {
+          "f1": 0.8395061728395061,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0302": {
+          "f1": 0.8051948051948052,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0322": {
+          "f1": 0.8,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0323": {
+          "f1": 0.8,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 51,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0329": {
+          "f1": 0.8939393939393939,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 65,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "5+",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0348": {
+          "f1": 0.8478260869565218,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0353": {
+          "f1": 0.9302325581395349,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0367": {
+          "f1": 0.8636363636363636,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 45,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0378": {
+          "f1": 0.8604651162790697,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0380": {
+          "f1": 0.8484848484848485,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 51,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0387": {
+          "f1": 0.7916666666666665,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0399": {
+          "f1": 0.9367088607594937,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0401": {
+          "f1": 0.9367088607594937,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0410": {
+          "f1": 0.676923076923077,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 65,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "5+",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0435": {
+          "f1": 0.8974358974358975,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0437": {
+          "f1": 0.8641975308641976,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0469": {
+          "f1": 0.8641975308641976,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        }
+      }
+    },
+    {
+      "run": "409img_4bit",
+      "dir": "tmp/eval/409img_4bit",
+      "meta": {
+        "model_path": "outputs/adapters/run1_4b_409img",
+        "is_base_model": false,
+        "load_in_4bit": true,
+        "image_resize": 2048,
+        "max_seq_length": 8096,
+        "max_new_tokens": 2048,
+        "decoding": "greedy (do_sample=False)",
+        "images_dir": "dataset/holdout_images",
+        "config": "configs/config.yaml",
+        "prompt_file": "prompts/extraction_prompt.txt",
+        "prompt_sha256": "6432ff1f616c87d4260c730a8f229ffe8e9d322b1807beaed25919772e158859",
+        "git_sha": "7d10438-dirty",
+        "n_images": 40
+      },
+      "overall": {
+        "precision": 0.9149048625792812,
+        "recall": 0.9187898089171974,
+        "f1": 0.916843220338983
+      },
+      "sections": {
+        "metadata": {
+          "precision": 0.9552715654952076,
+          "recall": 0.9583333333333334,
+          "f1": 0.9568000000000001,
+          "tp": 299,
+          "fp": 14,
+          "fn": 13
+        },
+        "headers": {
+          "precision": 0.931758530183727,
+          "recall": 0.9416445623342176,
+          "f1": 0.9366754617414248,
+          "tp": 710,
+          "fp": 52,
+          "fn": 44
+        },
+        "owners": {
+          "precision": 0.8192419825072886,
+          "recall": 0.8216374269005848,
+          "f1": 0.8204379562043796,
+          "tp": 281,
+          "fp": 62,
+          "fn": 61
+        },
+        "dags": {
+          "precision": 0.94,
+          "recall": 0.94,
+          "f1": 0.94,
+          "tp": 282,
+          "fp": 18,
+          "fn": 18
+        },
+        "remarks": {
+          "precision": 0.7727272727272727,
+          "recall": 0.7083333333333334,
+          "f1": 0.7391304347826088,
+          "tp": 17,
+          "fp": 5,
+          "fn": 7
+        },
+        "summary": {
+          "precision": 0.8611111111111112,
+          "recall": 0.8611111111111112,
+          "f1": 0.8611111111111112,
+          "tp": 62,
+          "fp": 10,
+          "fn": 10
+        },
+        "scalar": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 80,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": {
+        "headers.label": {
+          "tp": 457,
+          "fp": 35,
+          "fn": 35,
+          "section": "headers",
+          "support": 492,
+          "precision": 0.9288617886178862,
+          "recall": 0.9288617886178862,
+          "f1": 0.9288617886178862
+        },
+        "dags[A].৭": {
+          "tp": 45,
+          "fp": 2,
+          "fn": 2,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.9574468085106383,
+          "recall": 0.9574468085106383,
+          "f1": 0.9574468085106385
+        },
+        "summary.total_land_acre": {
+          "tp": 20,
+          "fp": 4,
+          "fn": 2,
+          "section": "summary",
+          "support": 22,
+          "precision": 0.8333333333333334,
+          "recall": 0.9090909090909091,
+          "f1": 0.8695652173913043
+        },
+        "owners.top_row": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "owners",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "owners.address": {
+          "tp": 21,
+          "fp": 24,
+          "fn": 24,
+          "section": "owners",
+          "support": 45,
+          "precision": 0.4666666666666667,
+          "recall": 0.4666666666666667,
+          "f1": 0.4666666666666667
+        },
+        "metadata.জেএলনং": {
+          "tp": 38,
+          "fp": 0,
+          "fn": 2,
+          "section": "metadata",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9743589743589743
+        },
+        "headers.sub_label": {
+          "tp": 253,
+          "fp": 17,
+          "fn": 9,
+          "section": "headers",
+          "support": 262,
+          "precision": 0.937037037037037,
+          "recall": 0.9656488549618321,
+          "f1": 0.9511278195488722
+        },
+        "owners.share": {
+          "tp": 88,
+          "fp": 1,
+          "fn": 0,
+          "section": "owners",
+          "support": 88,
+          "precision": 0.9887640449438202,
+          "recall": 1.0,
+          "f1": 0.9943502824858756
+        },
+        "owners.name": {
+          "tp": 71,
+          "fp": 20,
+          "fn": 18,
+          "section": "owners",
+          "support": 89,
+          "precision": 0.7802197802197802,
+          "recall": 0.797752808988764,
+          "f1": 0.7888888888888889
+        },
+        "metadata.বিভাগ": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.খতিয়াননং": {
+          "tp": 39,
+          "fp": 1,
+          "fn": 0,
+          "section": "metadata",
+          "support": 39,
+          "precision": 0.975,
+          "recall": 1.0,
+          "f1": 0.9873417721518987
+        },
+        "owners.father_name": {
+          "tp": 25,
+          "fp": 8,
+          "fn": 8,
+          "section": "owners",
+          "support": 33,
+          "precision": 0.7575757575757576,
+          "recall": 0.7575757575757576,
+          "f1": 0.7575757575757576
+        },
+        "dags[A].৪": {
+          "tp": 46,
+          "fp": 1,
+          "fn": 1,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.9787234042553191,
+          "recall": 0.9787234042553191,
+          "f1": 0.9787234042553191
+        },
+        "summary.total_land_percentage": {
+          "tp": 39,
+          "fp": 0,
+          "fn": 0,
+          "section": "summary",
+          "support": 39,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.মৌজা": {
+          "tp": 38,
+          "fp": 2,
+          "fn": 2,
+          "section": "metadata",
+          "support": 40,
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1": 0.9500000000000001
+        },
+        "summary.other": {
+          "tp": 3,
+          "fp": 6,
+          "fn": 8,
+          "section": "summary",
+          "support": 11,
+          "precision": 0.3333333333333333,
+          "recall": 0.2727272727272727,
+          "f1": 0.3
+        },
+        "dags[A].৮(খ)": {
+          "tp": 45,
+          "fp": 2,
+          "fn": 2,
+          "section": "dags",
+          "support": 47,
+          "precision": 0.9574468085106383,
+          "recall": 0.9574468085106383,
+          "f1": 0.9574468085106385
+        },
+        "scalar.page": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "scalar",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.রেসানং": {
+          "tp": 21,
+          "fp": 6,
+          "fn": 0,
+          "section": "metadata",
+          "support": 21,
+          "precision": 0.7777777777777778,
+          "recall": 1.0,
+          "f1": 0.8750000000000001
+        },
+        "metadata.জেলা": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[A].৫(ক)": {
+          "tp": 27,
+          "fp": 2,
+          "fn": 5,
+          "section": "dags",
+          "support": 32,
+          "precision": 0.9310344827586207,
+          "recall": 0.84375,
+          "f1": 0.8852459016393444
+        },
+        "metadata.থানা": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "scalar.table": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "section": "scalar",
+          "support": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.পৃষ্ঠানং": {
+          "tp": 20,
+          "fp": 3,
+          "fn": 3,
+          "section": "metadata",
+          "support": 23,
+          "precision": 0.8695652173913043,
+          "recall": 0.8695652173913043,
+          "f1": 0.8695652173913043
+        },
+        "dags[B].৬": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 1,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1": 0.9166666666666666
+        },
+        "owners.spouse_name": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 3,
+          "section": "owners",
+          "support": 19,
+          "precision": 0.9411764705882353,
+          "recall": 0.8421052631578947,
+          "f1": 0.8888888888888888
+        },
+        "owners.serial": {
+          "tp": 20,
+          "fp": 8,
+          "fn": 8,
+          "section": "owners",
+          "support": 28,
+          "precision": 0.7142857142857143,
+          "recall": 0.7142857142857143,
+          "f1": 0.7142857142857143
+        },
+        "dags[B].৩(ক)": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৫(খ)": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "section": "dags",
+          "support": 7,
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1": 0.923076923076923
+        },
+        "dags[B].৭(খ)": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.শীটনং": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৩(খ)": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334
+        },
+        "dags[B].৪(গ)": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৪(খ)": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 1,
+          "section": "dags",
+          "support": 12,
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1": 0.9166666666666666
+        },
+        "metadata.জরিপেরনাম": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "section": "metadata",
+          "support": 11,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৭(ক)": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "section": "dags",
+          "support": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "dags[A].৬(খ)": {
+          "tp": 25,
+          "fp": 1,
+          "fn": 1,
+          "section": "dags",
+          "support": 26,
+          "precision": 0.9615384615384616,
+          "recall": 0.9615384615384616,
+          "f1": 0.9615384615384616
+        },
+        "dags[A].৫(খ)": {
+          "tp": 13,
+          "fp": 5,
+          "fn": 2,
+          "section": "dags",
+          "support": 15,
+          "precision": 0.7222222222222222,
+          "recall": 0.8666666666666667,
+          "f1": 0.7878787878787877
+        },
+        "remarks.৯": {
+          "tp": 6,
+          "fp": 2,
+          "fn": 3,
+          "section": "remarks",
+          "support": 9,
+          "precision": 0.75,
+          "recall": 0.6666666666666666,
+          "f1": 0.7058823529411765
+        },
+        "remarks.starts_at_dag_number": {
+          "tp": 9,
+          "fp": 2,
+          "fn": 3,
+          "section": "remarks",
+          "support": 12,
+          "precision": 0.8181818181818182,
+          "recall": 0.75,
+          "f1": 0.7826086956521738
+        },
+        "metadata.রেএলনং": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "section": "metadata",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেংসংনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "remarks.৮": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "section": "remarks",
+          "support": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "dags[A].৮(ক)": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dags[B].৫(ক)": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "section": "dags",
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "metadata.বাংলাদেশফরমনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেংসাংনং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "section": "metadata",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "metadata.রেসা২২নং": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "section": "metadata",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "rows": {
+        "owners": {
+          "exact": 38,
+          "over": 2,
+          "under": 0,
+          "gt": 89,
+          "pred": 91
+        },
+        "dags": {
+          "exact": 40,
+          "over": 0,
+          "under": 0,
+          "gt": 59,
+          "pred": 59
+        }
+      },
+      "exact_doc_match": 2,
+      "n_docs": 40,
+      "structural": {
+        "ok": 40,
+        "unparseable": 0,
+        "missing": 0,
+        "incomplete_keys": 0
+      },
+      "per_doc": {
+        "khatian_0004": {
+          "f1": 0.9885057471264368,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0013": {
+          "f1": 0.8444444444444444,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 68,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0014": {
+          "f1": 0.8672566371681416,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 57,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0016": {
+          "f1": 0.8727272727272727,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 55,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0017": {
+          "f1": 0.912280701754386,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 56,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "4+",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0045": {
+          "f1": 0.9382716049382716,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0048": {
+          "f1": 0.9795918367346939,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0053": {
+          "f1": 0.8817204301075269,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0058": {
+          "f1": 0.9887640449438202,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0075": {
+          "f1": 0.9382716049382716,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0085": {
+          "f1": 0.9365079365079365,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 63,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0105": {
+          "f1": 1.0,
+          "exact": true,
+          "status": "ok",
+          "n_gt_leaves": 45,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0115": {
+          "f1": 0.9090909090909091,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 44,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0116": {
+          "f1": 0.8813559322033899,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 60,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "2-4",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0118": {
+          "f1": 0.9782608695652174,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0123": {
+          "f1": 0.8974358974358975,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0129": {
+          "f1": 0.8936170212765957,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0144": {
+          "f1": 0.9743589743589743,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0146": {
+          "f1": 0.942528735632184,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0228": {
+          "f1": 0.9230769230769231,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0230": {
+          "f1": 0.8571428571428571,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0243": {
+          "f1": 1.0,
+          "exact": true,
+          "status": "ok",
+          "n_gt_leaves": 38,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0272": {
+          "f1": 0.9787234042553191,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 47,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "2-4",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0294": {
+          "f1": 0.9382716049382716,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0302": {
+          "f1": 0.8536585365853658,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0322": {
+          "f1": 0.8913043478260869,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0323": {
+          "f1": 0.9215686274509803,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 51,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0329": {
+          "f1": 0.8939393939393939,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 65,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "4+",
+            "dag_count": "5+",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0348": {
+          "f1": 0.8085106382978724,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 46,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0353": {
+          "f1": 0.898876404494382,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0367": {
+          "f1": 0.9555555555555556,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 45,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0378": {
+          "f1": 0.8409090909090908,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 43,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0380": {
+          "f1": 0.9306930693069307,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 51,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0387": {
+          "f1": 0.9183673469387755,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 49,
+          "strata": {
+            "form_variant": "B",
+            "owner_count": "2-3",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "yes"
+          }
+        },
+        "khatian_0399": {
+          "f1": 0.9230769230769231,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0401": {
+          "f1": 0.9873417721518987,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 39,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0410": {
+          "f1": 0.9302325581395349,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 65,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "5+",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0435": {
+          "f1": 0.9382716049382716,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0437": {
+          "f1": 0.9,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 41,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "no",
+            "rare_metadata": "no"
+          }
+        },
+        "khatian_0469": {
+          "f1": 0.8536585365853658,
+          "exact": false,
+          "status": "ok",
+          "n_gt_leaves": 40,
+          "strata": {
+            "form_variant": "A",
+            "owner_count": "1",
+            "dag_count": "0-1",
+            "has_remarks": "yes",
+            "rare_metadata": "no"
+          }
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "run": "87img_4bit",
+      "baseline": "base_4bit",
+      "n": 40,
+      "mean_delta_pts": 57.202053208208724,
+      "ci95_pts": [
+        54.41855215087882,
+        59.98447211079756
+      ],
+      "p_bootstrap": 0.0,
+      "significant": true,
+      "mcnemar": {
+        "b_only": 1,
+        "a_only": 0,
+        "p": 1.0
+      }
+    },
+    {
+      "run": "409img_4bit",
+      "baseline": "base_4bit",
+      "n": 40,
+      "mean_delta_pts": 60.42946443864938,
+      "ci95_pts": [
+        57.61203758283982,
+        63.33205904871798
+      ],
+      "p_bootstrap": 0.0,
+      "significant": true,
+      "mcnemar": {
+        "b_only": 2,
+        "a_only": 0,
+        "p": 0.5
+      }
+    }
+  ]
+}
