@@ -1,0 +1,998 @@
+[
+  {
+    "run": "base_4bit",
+    "dir": "tmp/eval/base_4bit",
+    "meta": {
+      "model_path": "unsloth/Qwen3.5-4B",
+      "is_base_model": true,
+      "load_in_4bit": true,
+      "image_resize": 2048,
+      "max_seq_length": 8096,
+      "max_new_tokens": 2048,
+      "decoding": "greedy (do_sample=False)",
+      "images_dir": "dataset/holdout_images",
+      "config": "configs/config.yaml",
+      "prompt_file": "prompts/extraction_prompt.txt",
+      "prompt_sha256": "6432ff1f616c87d4260c730a8f229ffe8e9d322b1807beaed25919772e158859",
+      "git_sha": "7d10438-dirty",
+      "n_images": 40
+    },
+    "overall": {
+      "precision": 0.30965005302226933,
+      "recall": 0.3099787685774947,
+      "f1": 0.309814323607427
+    },
+    "sections": {
+      "metadata": {
+        "precision": 0.5297805642633229,
+        "recall": 0.5416666666666666,
+        "f1": 0.5356576862123614,
+        "tp": 169,
+        "fp": 150,
+        "fn": 143
+      },
+      "headers": {
+        "precision": 0.2465753424657534,
+        "recall": 0.1909814323607427,
+        "f1": 0.21524663677130043,
+        "tp": 144,
+        "fp": 440,
+        "fn": 610
+      },
+      "owners": {
+        "precision": 0.35845213849287166,
+        "recall": 0.5146198830409356,
+        "f1": 0.42256902761104437,
+        "tp": 176,
+        "fp": 315,
+        "fn": 166
+      },
+      "dags": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 184,
+        "fn": 300
+      },
+      "remarks": {
+        "precision": 0.056,
+        "recall": 0.2916666666666667,
+        "f1": 0.09395973154362416,
+        "tp": 7,
+        "fp": 118,
+        "fn": 17
+      },
+      "summary": {
+        "precision": 0.09523809523809523,
+        "recall": 0.1388888888888889,
+        "f1": 0.11299435028248588,
+        "tp": 10,
+        "fp": 95,
+        "fn": 62
+      },
+      "scalar": {
+        "precision": 1.0,
+        "recall": 0.975,
+        "f1": 0.9873417721518987,
+        "tp": 78,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "exact_doc_match": 0,
+    "n_docs": 40,
+    "structural": {
+      "ok": 39,
+      "unparseable": 1,
+      "missing": 0,
+      "incomplete_keys": 0
+    },
+    "per_doc": {
+      "khatian_0004": {
+        "f1": 0.2549019607843137,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0013": {
+        "f1": 0.36641221374045796,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 68
+      },
+      "khatian_0014": {
+        "f1": 0.3333333333333333,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 57
+      },
+      "khatian_0016": {
+        "f1": 0.4464285714285714,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 55
+      },
+      "khatian_0017": {
+        "f1": 0.40310077519379844,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 56
+      },
+      "khatian_0045": {
+        "f1": 0.27848101265822783,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0048": {
+        "f1": 0.23404255319148937,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0053": {
+        "f1": 0.23404255319148937,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0058": {
+        "f1": 0.2891566265060241,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0075": {
+        "f1": 0.3209876543209877,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0085": {
+        "f1": 0.32592592592592595,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 63
+      },
+      "khatian_0105": {
+        "f1": 0.37777777777777777,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 45
+      },
+      "khatian_0115": {
+        "f1": 0.23157894736842105,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0116": {
+        "f1": 0.1889763779527559,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 60
+      },
+      "khatian_0118": {
+        "f1": 0.23529411764705882,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0123": {
+        "f1": 0.368421052631579,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0129": {
+        "f1": 0.23300970873786409,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0144": {
+        "f1": 0.32,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0146": {
+        "f1": 0.4473684210526315,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0228": {
+        "f1": 0.25,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0230": {
+        "f1": 0.0,
+        "exact": false,
+        "status": "unparseable",
+        "n_gt_leaves": 49
+      },
+      "khatian_0243": {
+        "f1": 0.3714285714285715,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 38
+      },
+      "khatian_0272": {
+        "f1": 0.32941176470588235,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0294": {
+        "f1": 0.22448979591836735,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0302": {
+        "f1": 0.27906976744186046,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0322": {
+        "f1": 0.24999999999999994,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0323": {
+        "f1": 0.27722772277227725,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 51
+      },
+      "khatian_0329": {
+        "f1": 0.40944881889763785,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 65
+      },
+      "khatian_0348": {
+        "f1": 0.37209302325581395,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0353": {
+        "f1": 0.37333333333333335,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0367": {
+        "f1": 0.29411764705882354,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 45
+      },
+      "khatian_0378": {
+        "f1": 0.2857142857142857,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0380": {
+        "f1": 0.27999999999999997,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 51
+      },
+      "khatian_0387": {
+        "f1": 0.3716814159292035,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0399": {
+        "f1": 0.33333333333333337,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0401": {
+        "f1": 0.32967032967032966,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0410": {
+        "f1": 0.32432432432432434,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 65
+      },
+      "khatian_0435": {
+        "f1": 0.3733333333333333,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0437": {
+        "f1": 0.35000000000000003,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0469": {
+        "f1": 0.28571428571428575,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      }
+    }
+  },
+  {
+    "run": "87img_4bit",
+    "dir": "tmp/eval/87img_4bit",
+    "meta": {
+      "model_path": "outputs/adapters/run1",
+      "is_base_model": false,
+      "load_in_4bit": true,
+      "image_resize": 2048,
+      "max_seq_length": 8096,
+      "max_new_tokens": 2048,
+      "decoding": "greedy (do_sample=False)",
+      "images_dir": "dataset/holdout_images",
+      "config": "configs/config.yaml",
+      "prompt_file": "prompts/extraction_prompt.txt",
+      "prompt_sha256": "6432ff1f616c87d4260c730a8f229ffe8e9d322b1807beaed25919772e158859",
+      "git_sha": "7d10438-dirty",
+      "n_images": 40
+    },
+    "overall": {
+      "precision": 0.8810926620246384,
+      "recall": 0.8731422505307855,
+      "f1": 0.8770994401492935
+    },
+    "sections": {
+      "metadata": {
+        "precision": 0.879746835443038,
+        "recall": 0.8910256410256411,
+        "f1": 0.8853503184713376,
+        "tp": 278,
+        "fp": 38,
+        "fn": 34
+      },
+      "headers": {
+        "precision": 0.9339622641509434,
+        "recall": 0.9190981432360743,
+        "f1": 0.9264705882352943,
+        "tp": 693,
+        "fp": 49,
+        "fn": 61
+      },
+      "owners": {
+        "precision": 0.771513353115727,
+        "recall": 0.7602339181286549,
+        "f1": 0.7658321060382917,
+        "tp": 260,
+        "fp": 77,
+        "fn": 82
+      },
+      "dags": {
+        "precision": 0.85,
+        "recall": 0.85,
+        "f1": 0.85,
+        "tp": 255,
+        "fp": 45,
+        "fn": 45
+      },
+      "remarks": {
+        "precision": 0.7272727272727273,
+        "recall": 0.6666666666666666,
+        "f1": 0.6956521739130435,
+        "tp": 16,
+        "fp": 6,
+        "fn": 8
+      },
+      "summary": {
+        "precision": 0.9,
+        "recall": 0.875,
+        "f1": 0.8873239436619719,
+        "tp": 63,
+        "fp": 7,
+        "fn": 9
+      },
+      "scalar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 80,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "exact_doc_match": 1,
+    "n_docs": 40,
+    "structural": {
+      "ok": 40,
+      "unparseable": 0,
+      "missing": 0,
+      "incomplete_keys": 0
+    },
+    "per_doc": {
+      "khatian_0004": {
+        "f1": 0.9655172413793104,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0013": {
+        "f1": 0.8382352941176471,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 68
+      },
+      "khatian_0014": {
+        "f1": 0.8771929824561403,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 57
+      },
+      "khatian_0016": {
+        "f1": 0.8909090909090909,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 55
+      },
+      "khatian_0017": {
+        "f1": 0.9285714285714286,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 56
+      },
+      "khatian_0045": {
+        "f1": 0.975,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0048": {
+        "f1": 0.9795918367346939,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0053": {
+        "f1": 0.9361702127659575,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0058": {
+        "f1": 1.0,
+        "exact": true,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0075": {
+        "f1": 0.9629629629629629,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0085": {
+        "f1": 0.9682539682539683,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 63
+      },
+      "khatian_0105": {
+        "f1": 0.9555555555555556,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 45
+      },
+      "khatian_0115": {
+        "f1": 0.8636363636363636,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0116": {
+        "f1": 0.8983050847457628,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 60
+      },
+      "khatian_0118": {
+        "f1": 0.9130434782608695,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0123": {
+        "f1": 0.8860759493670887,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0129": {
+        "f1": 0.8510638297872339,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0144": {
+        "f1": 0.9487179487179487,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0146": {
+        "f1": 0.896551724137931,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0228": {
+        "f1": 0.8974358974358975,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0230": {
+        "f1": 0.6326530612244898,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0243": {
+        "f1": 0.88,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 38
+      },
+      "khatian_0272": {
+        "f1": 0.924731182795699,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0294": {
+        "f1": 0.8395061728395061,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0302": {
+        "f1": 0.7792207792207793,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0322": {
+        "f1": 0.7777777777777778,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0323": {
+        "f1": 0.8,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 51
+      },
+      "khatian_0329": {
+        "f1": 0.8939393939393939,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 65
+      },
+      "khatian_0348": {
+        "f1": 0.8260869565217391,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0353": {
+        "f1": 0.9302325581395349,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0367": {
+        "f1": 0.8409090909090908,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 45
+      },
+      "khatian_0378": {
+        "f1": 0.8372093023255814,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0380": {
+        "f1": 0.8484848484848485,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 51
+      },
+      "khatian_0387": {
+        "f1": 0.7916666666666665,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0399": {
+        "f1": 0.9367088607594937,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0401": {
+        "f1": 0.9113924050632911,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0410": {
+        "f1": 0.676923076923077,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 65
+      },
+      "khatian_0435": {
+        "f1": 0.8974358974358975,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0437": {
+        "f1": 0.8641975308641976,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0469": {
+        "f1": 0.8641975308641976,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      }
+    }
+  },
+  {
+    "run": "409img_4bit",
+    "dir": "tmp/eval/409img_4bit",
+    "meta": {
+      "model_path": "outputs/adapters/run1_4b_409img",
+      "is_base_model": false,
+      "load_in_4bit": true,
+      "image_resize": 2048,
+      "max_seq_length": 8096,
+      "max_new_tokens": 2048,
+      "decoding": "greedy (do_sample=False)",
+      "images_dir": "dataset/holdout_images",
+      "config": "configs/config.yaml",
+      "prompt_file": "prompts/extraction_prompt.txt",
+      "prompt_sha256": "6432ff1f616c87d4260c730a8f229ffe8e9d322b1807beaed25919772e158859",
+      "git_sha": "7d10438-dirty",
+      "n_images": 40
+    },
+    "overall": {
+      "precision": 0.9080338266384778,
+      "recall": 0.9118895966029724,
+      "f1": 0.9099576271186441
+    },
+    "sections": {
+      "metadata": {
+        "precision": 0.9137380191693291,
+        "recall": 0.9166666666666666,
+        "f1": 0.9151999999999999,
+        "tp": 286,
+        "fp": 27,
+        "fn": 26
+      },
+      "headers": {
+        "precision": 0.931758530183727,
+        "recall": 0.9416445623342176,
+        "f1": 0.9366754617414248,
+        "tp": 710,
+        "fp": 52,
+        "fn": 44
+      },
+      "owners": {
+        "precision": 0.8192419825072886,
+        "recall": 0.8216374269005848,
+        "f1": 0.8204379562043796,
+        "tp": 281,
+        "fp": 62,
+        "fn": 61
+      },
+      "dags": {
+        "precision": 0.94,
+        "recall": 0.94,
+        "f1": 0.94,
+        "tp": 282,
+        "fp": 18,
+        "fn": 18
+      },
+      "remarks": {
+        "precision": 0.7727272727272727,
+        "recall": 0.7083333333333334,
+        "f1": 0.7391304347826088,
+        "tp": 17,
+        "fp": 5,
+        "fn": 7
+      },
+      "summary": {
+        "precision": 0.8611111111111112,
+        "recall": 0.8611111111111112,
+        "f1": 0.8611111111111112,
+        "tp": 62,
+        "fp": 10,
+        "fn": 10
+      },
+      "scalar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 80,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "exact_doc_match": 1,
+    "n_docs": 40,
+    "structural": {
+      "ok": 40,
+      "unparseable": 0,
+      "missing": 0,
+      "incomplete_keys": 0
+    },
+    "per_doc": {
+      "khatian_0004": {
+        "f1": 0.9885057471264368,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0013": {
+        "f1": 0.8444444444444444,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 68
+      },
+      "khatian_0014": {
+        "f1": 0.8672566371681416,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 57
+      },
+      "khatian_0016": {
+        "f1": 0.8545454545454545,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 55
+      },
+      "khatian_0017": {
+        "f1": 0.8947368421052632,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 56
+      },
+      "khatian_0045": {
+        "f1": 0.9382716049382716,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0048": {
+        "f1": 0.9795918367346939,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0053": {
+        "f1": 0.8817204301075269,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0058": {
+        "f1": 0.9887640449438202,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0075": {
+        "f1": 0.9382716049382716,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0085": {
+        "f1": 0.9365079365079365,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 63
+      },
+      "khatian_0105": {
+        "f1": 0.9777777777777777,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 45
+      },
+      "khatian_0115": {
+        "f1": 0.9090909090909091,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 44
+      },
+      "khatian_0116": {
+        "f1": 0.8813559322033899,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 60
+      },
+      "khatian_0118": {
+        "f1": 0.9565217391304348,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0123": {
+        "f1": 0.8974358974358975,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0129": {
+        "f1": 0.8936170212765957,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0144": {
+        "f1": 0.9487179487179487,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0146": {
+        "f1": 0.9195402298850575,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0228": {
+        "f1": 0.9230769230769231,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0230": {
+        "f1": 0.8367346938775511,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0243": {
+        "f1": 1.0,
+        "exact": true,
+        "status": "ok",
+        "n_gt_leaves": 38
+      },
+      "khatian_0272": {
+        "f1": 0.9787234042553191,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 47
+      },
+      "khatian_0294": {
+        "f1": 0.9382716049382716,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0302": {
+        "f1": 0.8292682926829268,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0322": {
+        "f1": 0.8913043478260869,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0323": {
+        "f1": 0.9019607843137255,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 51
+      },
+      "khatian_0329": {
+        "f1": 0.8939393939393939,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 65
+      },
+      "khatian_0348": {
+        "f1": 0.7872340425531915,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 46
+      },
+      "khatian_0353": {
+        "f1": 0.8764044943820224,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0367": {
+        "f1": 0.9333333333333333,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 45
+      },
+      "khatian_0378": {
+        "f1": 0.8181818181818183,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 43
+      },
+      "khatian_0380": {
+        "f1": 0.9306930693069307,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 51
+      },
+      "khatian_0387": {
+        "f1": 0.9183673469387755,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 49
+      },
+      "khatian_0399": {
+        "f1": 0.9230769230769231,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0401": {
+        "f1": 0.9873417721518987,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 39
+      },
+      "khatian_0410": {
+        "f1": 0.9302325581395349,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 65
+      },
+      "khatian_0435": {
+        "f1": 0.9382716049382716,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      },
+      "khatian_0437": {
+        "f1": 0.9,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 41
+      },
+      "khatian_0469": {
+        "f1": 0.8536585365853658,
+        "exact": false,
+        "status": "ok",
+        "n_gt_leaves": 40
+      }
+    }
+  }
+]

@@ -1,0 +1,4 @@
+# Ground-truth labels and eval results are byte-significant: never let git
+# rewrite their line endings.
+*.json -text
+*.raw.txt -text

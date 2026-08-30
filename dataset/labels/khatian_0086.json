@@ -1,0 +1,265 @@
+{
+  "page": 1,
+  "table": 1,
+  "metadata": {
+    "বিভাগ": "ঢাকা",
+    "জেলা": "ঢাকা",
+    "থানা": "সাভার",
+    "মৌজা": "দক্ষিণ শ্যামপুর",
+    "জে,এল,নং": "২০০",
+    "রেঃ সাঃ নং": "*",
+    "খতিয়ান নং": "৮২৭",
+    "পৃষ্ঠা নং": "১"
+  },
+  "headers": [
+    {
+      "code": "১",
+      "sub_label": "",
+      "label": "মালিক, অকৃষি প্রজা বা ইজারাদারের নাম ও ঠিকানা"
+    },
+    {
+      "code": "২",
+      "sub_label": "",
+      "label": "অংশ"
+    },
+    {
+      "code": "৩",
+      "sub_label": "",
+      "label": "রাজস্ব"
+    },
+    {
+      "code": "৪",
+      "sub_label": "",
+      "label": "দাগ নং"
+    },
+    {
+      "code": "৫(ক)",
+      "sub_label": "কৃষি",
+      "label": "জমির শ্রেণী"
+    },
+    {
+      "code": "৫(খ)",
+      "sub_label": "অকৃষি",
+      "label": "জমির শ্রেণী"
+    },
+    {
+      "code": "৬(ক)",
+      "sub_label": "একর",
+      "label": "দাগের মোট পরিমাণ"
+    },
+    {
+      "code": "৬(খ)",
+      "sub_label": "অযুতাংশ",
+      "label": "দাগের মোট পরিমাণ"
+    },
+    {
+      "code": "৭",
+      "sub_label": "",
+      "label": "দাগের মধ্যে অত্র খতিয়ানের অংশ"
+    },
+    {
+      "code": "৮(ক)",
+      "sub_label": "একর",
+      "label": "অংশানুযায়ী জমির পরিমাণ"
+    },
+    {
+      "code": "৮(খ)",
+      "sub_label": "অযুতাংশ",
+      "label": "অংশানুযায়ী জমির পরিমাণ"
+    },
+    {
+      "code": "৯",
+      "sub_label": "",
+      "label": "দখল বিষয়ক বা অন্যান্য বিশেষ মন্তব্য"
+    }
+  ],
+  "owners": [
+    {
+      "serial": "",
+      "top_row": "মালিক",
+      "name": "দং জয়নাল আবদীন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১০৪"
+    },
+    {
+      "serial": "",
+      "name": "একলাছ উদ্দিন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১০৪"
+    },
+    {
+      "serial": "",
+      "name": "সোহরাব উদ্দিন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১০৪"
+    },
+    {
+      "serial": "",
+      "name": "তারা মিয়া",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১০৩"
+    },
+    {
+      "serial": "",
+      "name": "মনির হোসেন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১০৩"
+    },
+    {
+      "serial": "",
+      "name": "আছুরা বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৫১"
+    },
+    {
+      "serial": "",
+      "name": "মিলন বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৫১"
+    },
+    {
+      "serial": "",
+      "name": "সানোয়ারা বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৫১"
+    },
+    {
+      "serial": "",
+      "name": "রাবেয়া বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৫১"
+    },
+    {
+      "serial": "",
+      "name": "ঝনু বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৫১"
+    },
+    {
+      "serial": "",
+      "name": "মাকছুদা বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৫১"
+    },
+    {
+      "serial": "",
+      "name": "কহিনুর বেগম",
+      "father_name": "পিং নুর মোহাম্মদ",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৫১"
+    },
+    {
+      "serial": "",
+      "name": "ছালেহা খাতুন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৬২"
+    },
+    {
+      "serial": "",
+      "name": "মনেজা খাতুন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "জং নুর মোহাম্মদ",
+      "address": "সাং নিজ",
+      "share": "০.০৬৩"
+    }
+  ],
+  "dags": [
+    {
+      "৩": "",
+      "৪": "৮১৪১",
+      "৫(ক)": "বাড়ী",
+      "৫(খ)": "",
+      "৬(ক)": "",
+      "৬(খ)": "২১৬৮",
+      "৭": "০.৩২৩",
+      "৮(ক)": "",
+      "৮(খ)": "০৭০২"
+    },
+    {
+      "৩": "",
+      "৪": "৮১৫০",
+      "৫(ক)": "ভিটা",
+      "৫(খ)": "",
+      "৬(ক)": "",
+      "৬(খ)": "১০৪০",
+      "৭": "০.৭১২",
+      "৮(ক)": "",
+      "৮(খ)": "০৭৪০"
+    },
+    {
+      "৩": "",
+      "৪": "৮১৬১",
+      "৫(ক)": "নাল",
+      "৫(খ)": "",
+      "৬(ক)": "",
+      "৬(খ)": "",
+      "৭": "১.০০",
+      "৮(ক)": "",
+      "৮(খ)": "০৯৪০"
+    },
+    {
+      "৩": "",
+      "৪": "৮১৬৩",
+      "৫(ক)": "নাল",
+      "৫(খ)": "",
+      "৬(ক)": "",
+      "৬(খ)": "",
+      "৭": "১.০০",
+      "৮(ক)": "",
+      "৮(খ)": "১৭১২"
+    }
+  ],
+  "remarks": [
+    {
+      "starts_at_dag_number": "৮১৪১",
+      "৯": "টিন/৩"
+    }
+  ],
+  "summary": {
+    "dag_count_note": "",
+    "total_land_acre": "০",
+    "total_land_percentage": "৪০৯৪",
+    "total_shotangsho_words": "",
+    "case_reference": "",
+    "other": ""
+  }
+}

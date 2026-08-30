@@ -1,0 +1,146 @@
+{
+  "page": 1,
+  "table": 1,
+  "metadata": {
+    "খতিয়ান নং": "৮৬০",
+    "পৃষ্ঠা নং": "১",
+    "বিভাগ": "ঢাকা",
+    "জেলা": "ঢাকা",
+    "থানা": "সাভার",
+    "মৌজা": "দক্ষিণ শ্যামপুর",
+    "জে,এল,নং": "২০০",
+    "রেঃ সাং নং": "*"
+  },
+  "headers": [
+    {
+      "code": "১",
+      "sub_label": "",
+      "label": "মালিক, অকৃষি প্রজা বা ইজারাদারের নাম ও ঠিকানা"
+    },
+    {
+      "code": "২",
+      "sub_label": "",
+      "label": "অংশ"
+    },
+    {
+      "code": "৩",
+      "sub_label": "",
+      "label": "রাজস্ব"
+    },
+    {
+      "code": "৪",
+      "sub_label": "",
+      "label": "দাগ নং"
+    },
+    {
+      "code": "৫(ক)",
+      "sub_label": "কৃষি",
+      "label": "জমির শ্রেণী"
+    },
+    {
+      "code": "৫(খ)",
+      "sub_label": "অকৃষি",
+      "label": "জমির শ্রেণী"
+    },
+    {
+      "code": "৬(ক)",
+      "sub_label": "একর",
+      "label": "দাগের মোট পরিমাণ"
+    },
+    {
+      "code": "৬(খ)",
+      "sub_label": "অযুতাংশ",
+      "label": "দাগের মোট পরিমাণ"
+    },
+    {
+      "code": "৭",
+      "sub_label": "",
+      "label": "দাগের মধ্যে অত্র খতিয়ানের অংশ"
+    },
+    {
+      "code": "৮(ক)",
+      "sub_label": "একর",
+      "label": "অংশানুযায়ী জমির পরিমাণ"
+    },
+    {
+      "code": "৮(খ)",
+      "sub_label": "অযুতাংশ",
+      "label": "অংশানুযায়ী জমির পরিমাণ"
+    },
+    {
+      "code": "৯",
+      "sub_label": "",
+      "label": "দখল বিষয়ক বা অন্যান্য বিশেষ মন্তব্য"
+    }
+  ],
+  "owners": [
+    {
+      "serial": "",
+      "top_row": "মালিক",
+      "name": "দং জামাল উদ্দিন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.৫৯৬"
+    },
+    {
+      "serial": "",
+      "name": "সফি উল্যা",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৬৫"
+    },
+    {
+      "serial": "",
+      "name": "আব্দুর রশিদ",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৬৫"
+    },
+    {
+      "serial": "",
+      "name": "সকিনা বেগম",
+      "father_name": "পিং আব্দুল কাদের",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৩২"
+    },
+    {
+      "serial": "",
+      "name": "নাছিমা খাতুন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "জং জামাল উদ্দিন",
+      "address": "সাং পূর্বহাটি",
+      "share": "০.২৪২"
+    }
+  ],
+  "dags": [
+    {
+      "৩": "",
+      "৪": "৬০১০",
+      "৫(ক)": "নাল",
+      "৫(খ)": "",
+      "৬(ক)": "",
+      "৬(খ)": "",
+      "৭": "১.০০",
+      "৮(ক)": "",
+      "৮(খ)": "৫৬৮০"
+    }
+  ],
+  "remarks": [],
+  "summary": {
+    "dag_count_note": "",
+    "total_land_acre": "০",
+    "total_land_percentage": "৫৬৮০",
+    "total_shotangsho_words": "",
+    "case_reference": "",
+    "other": ""
+  }
+}

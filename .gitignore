@@ -210,3 +210,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# --- vlm-training-pipeline -------------------------------------------------
+# Model weights: outputs/ is ~20 GB. Adapters and merged checkpoints are
+# reproducible from configs/ + dataset/ and belong in object storage, not git.
+outputs/adapters/*
+!outputs/adapters/.gitkeep
+outputs/merged/
+
+# Scratch prediction dirs. Regenerate with quick_eval.py / vllm_client.py.
+tmp/
+
+# Images (~1 GB). The LABELS below are tracked — they are the ground truth the
+# eval metric is defined against, and they must be version-controlled.
+dataset/images/
+dataset/holdout_images/
+dataset/screenshots/
+dataset/subsets/
+
+unsloth_compiled_cache/
+.idea/

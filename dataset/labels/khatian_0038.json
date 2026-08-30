@@ -1,0 +1,188 @@
+{
+  "page": 1,
+  "table": 1,
+  "metadata": {
+    "খতিয়ান নং": "২৯৪",
+    "জরিপের নাম": "বিডিএস",
+    "বিভাগ": "ঢাকা",
+    "জেলা": "ঢাকা",
+    "উপজেলা/থানা": "সাভার",
+    "মৌজা": "পিপুলিয়া",
+    "জে. এল:": "১৩২",
+    "শীট নং": "০০০"
+  },
+  "headers": [
+    {
+      "code": "১",
+      "sub_label": "",
+      "label": "মালিকের নাম, পিতা, মাতা, স্বামী/স্ত্রীর নাম(ব্যক্তি) ও ঠিকানা, জন্মনিবন্ধন/জাতীয় পরিচয় পত্র নম্বর(ব্যক্তি)"
+    },
+    {
+      "code": "২",
+      "sub_label": "",
+      "label": "মালিকানা অংশ"
+    },
+    {
+      "code": "৩(ক)",
+      "sub_label": "",
+      "label": "বর্তমান দাগ নম্বর"
+    },
+    {
+      "code": "৩(খ)",
+      "sub_label": "",
+      "label": "সাবেক দাগ নম্বর"
+    },
+    {
+      "code": "৪(ক)",
+      "sub_label": "কৃষি",
+      "label": "জমির শ্রেণী"
+    },
+    {
+      "code": "৪(খ)",
+      "sub_label": "অকৃষি",
+      "label": "জমির শ্রেণী"
+    },
+    {
+      "code": "৪(গ)",
+      "sub_label": "স্থানীয় নাম",
+      "label": "জমির শ্রেণী"
+    },
+    {
+      "code": "৫(ক)",
+      "sub_label": "একর",
+      "label": "দাগে মোট জমির পরিমাণ"
+    },
+    {
+      "code": "৫(খ)",
+      "sub_label": "অযুতাংশ",
+      "label": "দাগে মোট জমির পরিমাণ"
+    },
+    {
+      "code": "৬",
+      "sub_label": "",
+      "label": "দাগের মধ্যে এই খতিয়ানের অংশ"
+    },
+    {
+      "code": "৭(ক)",
+      "sub_label": "একর",
+      "label": "অংশ অনুযায়ী জমির পরিমাণ"
+    },
+    {
+      "code": "৭(খ)",
+      "sub_label": "অযুতাংশ",
+      "label": "অংশ অনুযায়ী জমির পরিমাণ"
+    },
+    {
+      "code": "৮",
+      "sub_label": "",
+      "label": "দখল বিষয়ক বা অন্যান্য বিশেষ মন্তব্য"
+    }
+  ],
+  "owners": [
+    {
+      "serial": "১",
+      "top_row": "বেসরকারী মালিক",
+      "name": "শাহ আলম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১৪৬"
+    },
+    {
+      "serial": "২",
+      "name": "আলী আলম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১৪৬"
+    },
+    {
+      "serial": "৩",
+      "name": "এখলাছুর রহমান",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১৪৬"
+    },
+    {
+      "serial": "৪",
+      "name": "গিয়াস উদ্দিন",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.১৪৫"
+    },
+    {
+      "serial": "৫",
+      "name": "নজিবন আক্তার",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৭৩"
+    },
+    {
+      "serial": "৬",
+      "name": "রওশনারা বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৭৩"
+    },
+    {
+      "serial": "৭",
+      "name": "সামছুন্নাহার বেগম",
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৭৩"
+    },
+    {
+      "serial": "৮",
+      "name": "নূরুন নাহার বেগম",
+      "father_name": "পিতা: লাল মিয়া",
+      "mother_name": "",
+      "spouse_name": "",
+      "address": "",
+      "share": "০.০৭৩"
+    },
+    {
+      "serial": "৯",
+      "name": "শাহরন বিবি", 
+      "father_name": "",
+      "mother_name": "",
+      "spouse_name": "স্বামী: লাল মিয়া",
+      "address": "ঠিকানা: কালিয়াকৈর পো: বিরুলিয়া",
+      "share": "০.১২৫"
+    }
+  ],
+  "dags": [
+    {
+      "৩(ক)": "১৫১০",
+      "৩(খ)": "২১৯",
+      "৪(ক)": "",
+      "৪(খ)": "অনাবাদি",
+      "৪(গ)": "নাল",
+      "৫(ক)": "১",
+      "৫(খ)": "৮৮৭২",
+      "৬": "০.০৫৩",
+      "৭(ক)": "",
+      "৭(খ)": "১০০০"
+    }
+  ],
+  "remarks": [],
+  "summary": {
+    "dag_count_note": "",
+    "total_land_acre": "",
+    "total_land_percentage": "১০০০",
+    "total_shotangsho_words": "",
+    "case_reference": "",
+    "other": ""
+  }
+}
