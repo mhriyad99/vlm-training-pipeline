@@ -1,0 +1,54 @@
+# Hand-written companion to the configs/subsets/n*.yaml learning-curve points.
+#
+# WHY: run1_4b_409img's eval_loss was still falling monotonically at its last
+# epoch (0.03063 -> 0.02556 -> 0.02439), so it may be UNDER-TRAINED rather than
+# data-starved. If six epochs on the same 409 images recovers most of what the
+# learning curve projects for more data, then the next labelling round is the
+# wrong lever and the fix is free.
+#
+# Identical to configs/config.yaml except num_train_epochs and output_dir, so
+# the comparison against 409img_4bit isolates schedule from data. load_best_
+# model_at_end is already true, so the kept adapter is the best epoch by
+# eval_loss, not the sixth.
+#
+# Run it like the curve points:
+#   uv run python src/train.py --config configs/n409_e6.yaml
+#   uv run python scripts/quick_eval.py --adapter outputs/adapters/n409_e6 \
+#       --load-in-4bit --out tmp/eval/n409_e6_4bit
+#   uv run python scripts/score.py tmp/eval/409img_4bit tmp/eval/n409_e6_4bit
+base_model: unsloth/Qwen3.5-4B
+load_in_4bit: false
+max_seq_length: 8096
+image_resize: 2048
+prompt_file: prompts/extraction_prompt.txt
+dataset:
+  images_dir: dataset/images
+  labels_dir: dataset/labels
+  image_ext: .jpg
+  holdout_images_dir: dataset/holdout_images
+  holdout_labels_dir: dataset/holdout_labels
+lora:
+  r: 16
+  alpha: 16
+  dropout: 0.05
+  finetune_vision_layers: true
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+training:
+  output_dir: outputs/adapters/n409_e6
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  num_train_epochs: 6
+  learning_rate: 0.0002
+  warmup_steps: 10
+  logging_steps: 1
+  save_strategy: epoch
+  seed: 3407
+  eval_strategy: epoch
+  per_device_eval_batch_size: 1
+  load_best_model_at_end: true
+  save_total_limit: 3
+inference:
+  max_new_tokens: 2048
+  temperature: 0.0
